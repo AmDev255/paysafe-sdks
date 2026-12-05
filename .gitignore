@@ -1,0 +1,9 @@
+sdks/
+reports/gitleaks.json
+reports/logs/
+.env
+.scan-local.json
+PLAN.md
+STATUS.md
+contract/doc-gaps.md
+node_modules/
