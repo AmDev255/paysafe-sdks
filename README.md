@@ -15,7 +15,7 @@ Directory of the official SDKs for the [PaySafe](https://paysafe.co.tz) payments
 | Ruby | https://github.com/AmDev255/paysafe-ruby | RubyGems `paysafe-tz` | Ruby 3.1+ |
 | Dart | https://github.com/AmDev255/paysafe-dart | pub.dev `paysafe_tz` | Dart 3 (servers) |
 
-Published so far: PHP on Packagist, Node.js and Next.js on npm, Python on PyPI, Ruby on RubyGems, Dart on pub.dev, and Go as a tagged module. The other SDKs are not on their registries yet; until then install them from their repositories as described in each README.
+Published: PHP on Packagist, Node.js and Next.js on npm, Python on PyPI, Java and Kotlin on Maven Central, Ruby on RubyGems, Dart on pub.dev, and Go as a tagged module. The .NET SDK is not on NuGet yet; install it from its repository as described in its README.
 
 ## What every SDK provides
 
