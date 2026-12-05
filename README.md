@@ -5,7 +5,7 @@ Directory of the official SDKs for the [PaySafe](https://paysafe.co.tz) payments
 | Language | Repository | Package | Runtime |
 |---|---|---|---|
 | PHP | https://github.com/AmDev255/paysafe-php | Packagist `paysafe-tz/paysafe-php` | PHP 8.1+ |
-| Node.js / TypeScript | https://github.com/AmDev255/paysafe-node | npm `paysafe-tz` | Node 18+ |
+| Node.js / TypeScript | https://github.com/AmDev255/paysafe-node | npm `paysafe-tz` | Node 20+ |
 | Next.js | https://github.com/AmDev255/paysafe-nextjs | npm `paysafe-tz-nextjs` | Next.js 14+ |
 | Python | https://github.com/AmDev255/paysafe-python | PyPI `paysafe-tz` | Python 3.9+ |
 | Go | https://github.com/AmDev255/paysafe-go | module `github.com/AmDev255/paysafe-go` | Go 1.21+ |
@@ -15,7 +15,7 @@ Directory of the official SDKs for the [PaySafe](https://paysafe.co.tz) payments
 | Ruby | https://github.com/AmDev255/paysafe-ruby | RubyGems `paysafe-tz` | Ruby 3.1+ |
 | Dart | https://github.com/AmDev255/paysafe-dart | pub.dev `paysafe_tz` | Dart 3 (servers) |
 
-Registry publication is pending; until then install each SDK from its repository as described in its README.
+Published so far: Node.js and Next.js on npm, Python on PyPI, and Go as a tagged module. The other SDKs are not on their registries yet; until then install them from their repositories as described in each README.
 
 ## What every SDK provides
 
